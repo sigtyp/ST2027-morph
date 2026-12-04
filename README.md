@@ -85,7 +85,7 @@ to                 to                         English
 Jahresabschlüsse   #jahr+es+ab+#schlüss+e     German 
 твоей              #т+вое$й                   Russian
 देखो                #देखो$                       Hindi 
-行け               #行 け$                     Japanese 
+行け               #行け$                     Japanese 
 đàn ông           #đàn +#ông                  Vietnamese
 </pre>
 
