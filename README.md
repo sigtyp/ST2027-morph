@@ -91,11 +91,9 @@ Jahresabschlüsse   #jahr+es+ab+#schlüss+e     German
 
 For languages with non-concatenative morphology, the annotation is based on IPA transcriptions. Discontinuous parts of a morpheme are enclosed in brackets to indicate that they belong together. Different bracket types are assigned in order of their first occurrence in the word: () for the first discontinuous morph, [] for the second, {} for the third, and <> for the fourth; see the following example
  with the transcription of the Arabic expression 
-<span dir="rtl">لجَنَاح</span>
+<span dir="rtl"> الجناح   </span>
 
-                                                                                                                                                                                                                لجَنَاح
-
-
+                                                                                                                       
 <pre>
 IPA transcription      Annotation                 Language
 ----------------------------------------------------------
