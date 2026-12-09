@@ -93,10 +93,13 @@ For languages with non-concatenative morphology, the annotation is based on IPA 
  with the transcription of the Arabic expression 
 <span dir="rtl">لجَنَاح</span>
 
+                                                                                                                                                                                                                لجَنَاح
+
+
 <pre>
 IPA transcription      Annotation                 Language
 ----------------------------------------------------------
-ʔal(#dʒ)anaː(ħ)i       ʔal+(#dʒ)[a](n)[aː](ħ)+i   Arabic
+ʔaldʒanaːħi            ʔal+(#dʒ)[a](n)[aː](ħ)+i   Arabic
 </pre>
 
 Further details on morph segmentation and root identification are provided in the annotation guidelines used to prepare the development and evaluation data: [Guidelines for manual annotation of morph segmentation and root identification](guidelines/morph-segmentation-guidelines.pdf)
